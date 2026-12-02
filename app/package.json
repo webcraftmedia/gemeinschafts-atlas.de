@@ -24,7 +24,7 @@
     "test:size": "size-limit"
   },
   "dependencies": {
-    "@nuxtjs/i18n": "^10.6.0",
+    "@nuxtjs/i18n": "^10.7.0",
     "@tailwindcss/vite": "^4.3.3",
     "maplibre-gl": "^6.11.2",
     "nuxt": "^4.5.2",
